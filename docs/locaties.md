@@ -1,17 +1,27 @@
-# Locaties
+# Important Locations
 
-De plaatsen waar dit universum zich afspeelt.
+This page describes important locations in Grand Theft Auto V.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Los Santos
 
-## VUL AAN
+Los Santos is the main city in GTA V. It is inspired by Los Angeles and contains many neighbourhoods, businesses and activities.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## Blaine County
 
-## VUL AAN
+Blaine County is a large rural area outside Los Santos. It includes deserts, small towns, mountains and countryside.
 
-VUL AAN
+## Vinewood
 
-## VUL AAN
+Vinewood is a famous area in Los Santos. It is known for its film industry, entertainment culture and the Vinewood sign.
 
-VUL AAN
+## Sandy Shores
+
+Sandy Shores is a small desert town in Blaine County. Trevor Philips lives in this area.
+
+## Mount Chiliad
+
+Mount Chiliad is a large mountain in the northern part of the game world. Players can explore it and enjoy the surrounding landscape.
+
+## Los Santos International Airport
+
+Los Santos International Airport is the main airport in the city. Players can use it to access aircraft and explore the world by air.
