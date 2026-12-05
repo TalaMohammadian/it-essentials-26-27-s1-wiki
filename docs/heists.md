@@ -25,3 +25,10 @@ Planning is an important part of every heist in GTA V. Players must prepare for 
 Each crew member has different skills. Some characters are better at driving, while others are useful for hacking or controlling security. These choices can influence the result of a heist.
 
 Heists are an important part of the story because they connect the three main characters. They also give players different ways to complete missions and experience the game.
+## Choosing the Crew
+
+Before starting a heist, players sometimes need to choose crew members. Each character has different abilities and experience. For example, some crew members are skilled drivers, while others are better at hacking or handling weapons.
+
+Choosing the right team is important because every member can influence the mission. An experienced crew member may cost more money, but can help the team complete the job more successfully. Players must think about the balance between skills and money.
+
+This system gives players more control over how they complete a heist. It also makes planning an important part of the gameplay.
